@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --color-background: #0a0118;
+  --color-foreground: #f0e6ff;
+  --color-card: #110225;
+  --color-card-foreground: #f0e6ff;
+  --color-popover: #110225;
+  --color-popover-foreground: #f0e6ff;
+  --color-primary: #a855f7;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #1a0a2e;
+  --color-secondary-foreground: #c4b5fd;
+  --color-muted: #1a0a2e;
+  --color-muted-foreground: #8b7faa;
+  --color-accent: #2d1b4e;
+  --color-accent-foreground: #c4b5fd;
+  --color-destructive: #ef4444;
+  --color-destructive-foreground: #ffffff;
+  --color-border: #2d1b4e;
+  --color-input: #2d1b4e;
+  --color-ring: #a855f7;
+  --radius: 0.75rem;
+  --font-sans: 'Space Grotesk', sans-serif;
+}
+
+/* Animation for the pulsing effect */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* Animation for the ping effect */
+@keyframes ping {
+  75%, 100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+/* Custom animations for the orbital timeline */
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.animate-ping {
+  animation: ping 1s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+/* Custom gradients */
+.bg-gradient-orbital {
+  background: linear-gradient(to bottom right, #6366f1, #3b82f6, #14b8a6);
+}
+
+/* Custom shadows */
+.shadow-orbital {
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+}
+
+/* Glow effects */
+.glow-purple {
+  box-shadow: 0 0 40px rgba(168, 85, 247, 0.3), 0 0 80px rgba(168, 85, 247, 0.1);
+}
+
+.text-glow {
+  text-shadow: 0 0 40px rgba(168, 85, 247, 0.5), 0 0 80px rgba(168, 85, 247, 0.3);
+}
+
+/* Smooth scrolling and remove overscroll bounce */
+html {
+  scroll-behavior: smooth;
+  overscroll-behavior: none;
+}
+
+body {
+  font-family: 'Space Grotesk', sans-serif;
+  background-color: #0a0118;
+  color: #f0e6ff;
+  overscroll-behavior: none;
+}
